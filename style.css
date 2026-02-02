@@ -1,0 +1,115 @@
+header{
+    background-color:#A65D33 ;
+    color: aliceblue;
+    padding: 10px;
+    position: sticky;
+    top:0;
+    display: flex;
+    z-index: 1000; 
+    justify-content: space-between; 
+    align-items: center;
+}
+nav a{
+    color: aliceblue;
+    padding: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #ffcc80;
+}
+.hero {
+    text-align: center;
+    padding: 30px;
+    background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover no-repeat;
+    color: aliceblue;
+    position: relative;
+}
+.heroContent{
+    background-color: #817d7ca2;
+    padding: 50px;
+    border-radius: 10px;
+    position: relative;
+}
+.orderBtn{
+    background-color: #bb4c0b;
+    color: aliceblue;
+    border: none;
+    border-radius: 20px;
+    padding: 15px;
+    margin-top: 10px;
+    position: absolute;
+    font-weight: bold;
+    cursor: pointer;
+}
+.orderBtn:hover {
+    background: #e64a19;
+}
+.drinks {
+    text-align: center;
+    margin-top: 70px;
+    position: relative;
+}
+.drinkContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+.drink {
+    width: 300px;
+    background: #d9d2d0;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    position: relative;
+}
+.drink img {
+    width: 100%;
+    border-radius: 10px;
+}
+.drink:hover {
+    transform: translateY(-10px);
+}
+.newsletter {
+    background: #bfab9f;
+    padding: 50px;
+    margin-top: 20px;
+    text-align: center;
+}
+.newsletter input {
+    padding: 10px;
+    margin: 10px;
+}
+button {
+    padding: 10px 20px;
+    background: #a65d33;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4e342e;
+}
+footer {
+    background: #a65d33;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+footer a {
+    color: #ffcc80;
+    padding: 5px;
+    text-decoration: none;
+}
+
+/* Media Query for mobile  */
+@media (max-width:600px){
+    
+}
+/* Tablet */
+@media (min-width:601px)and (max-width:900px){
+}
+/* laptop */
+@media (min-width:901px)and (max-width:1200px){
+}
